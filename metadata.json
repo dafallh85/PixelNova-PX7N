@@ -1,0 +1,17 @@
+{
+“name”: “PixelNova”,
+“symbol”: “PX7N”,
+“description”: “PixelNova (PX7N) is a Solana-based SPL token project.”,
+“image”: “https://raw.githubusercontent.com/dafallh85/PixelNova-PX7N/main/logo_PX7N.png”,
+“external_url”: “https://github.com/dafallh85/PixelNova-PX7N”,
+“attributes”: [],
+“properties”: {
+“category”: “image”,
+“files”: [
+{
+“uri”: “https://raw.githubusercontent.com/dafallh85/PixelNova-PX7N/main/logo_PX7N.png”,
+“type”: “image/png”
+}
+]
+}
+}
