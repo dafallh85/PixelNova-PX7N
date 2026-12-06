@@ -1,17 +1,44 @@
 {
   "name": "PixelNova",
   "symbol": "PX7N",
-  "description": "PixelNova (PX7N) is a Solana-based SPL token project.",
+  "description": "PixelNova is a Solana-based digital token project focused on blockchain innovation, decentralized technology, and the evolving Web3 ecosystem.",
   "image": "https://raw.githubusercontent.com/dafallh85/PixelNova-PX7N/main/logo_PX7N.png",
-  "external_url": "https://github.com/dafallh85/PixelNova-PX7N",
-  "attributes": [],
+  "external_url": "https://pixelnova.sbs/",
+  "seller_fee_basis_points": 0,
+  "attributes": [
+    {
+      "trait_type": "Network",
+      "value": "Solana"
+    },
+    {
+      "trait_type": "Token Standard",
+      "value": "SPL Token"
+    },
+    {
+      "trait_type": "Total Supply",
+      "value": "1000000000"
+    },
+    {
+      "trait_type": "Project Category",
+      "value": "Blockchain and Web3"
+    }
+  ],
   "properties": {
-    "category": "image",
     "files": [
       {
         "uri": "https://raw.githubusercontent.com/dafallh85/PixelNova-PX7N/main/logo_PX7N.png",
         "type": "image/png"
       }
-    ]
-  }
+    ],
+    "category": "image"
+  },
+  "website": "https://pixelnova.sbs/",
+  "email": "px7n@pixelnova.sbs",
+  "github": "https://github.com/dafallh85/PixelNova-PX7N",
+  "twitter": "https://x.com/pixelnovapx7n",
+  "telegram": "https://t.me/+7wad5y70s0MxYWY0",
+  "network": "Solana Mainnet",
+  "token_standard": "SPL Token",
+  "total_supply": "1000000000",
+  "mint_address": "ATV6CBkdv7m9pMxEW2UBShxw49bzA9ZKiLvrHFftzGUe"
 }
